@@ -1,0 +1,36 @@
+{
+  "name": "twitch-tools-tracklisting",
+  "version": "1.0.0",
+  "description": "Twitch bot for VirtualDJ tracklist monitoring and chat commands",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "tracklist-convert": "tsx src/convert.ts"
+  },
+  "keywords": [
+    "twitch",
+    "bot",
+    "virtualdj",
+    "tracklist"
+  ],
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@twurple/api": "^8.0.3",
+    "@twurple/auth": "^8.0.3",
+    "@twurple/chat": "^8.0.3",
+    "chokidar": "^5.0.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "music-metadata": "^11.12.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
